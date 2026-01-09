@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f2f4f8;
+}
+
+.app-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* --- Form --- */
+.note-form input,
+.note-form textarea {
+  width: 97%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.note-form input:focus,
+.note-form textarea:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+.note-form button {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.note-form button:disabled {
+  background-color: #a5b4fc;
+  cursor: not-allowed;
+}
+
+.note-form button:hover:not(:disabled) {
+  background-color: #3730a3;
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+/* --- Notes --- */
+.note-list {
+  margin-top: 20px;
+}
+
+.note-item {
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fefefe;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+  transition: transform 0.1s;
+}
+
+.note-item:hover {
+  transform: translateY(-2px);
+}
+
+.note-item button {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.note-item button:hover {
+  background-color: #b91c1c;
+}
+
+/* --- Loader & Empty --- */
+.loader {
+  text-align: center;
+  font-style: italic;
+  color: #4f46e5;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+.loader {
+  font-size: 1.2rem;
+  color: #4a90e2;
+  font-weight: 500;
+  margin-top: 20px;
+  text-align: center;
+}
